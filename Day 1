@@ -1,0 +1,10 @@
+#!/usr/bin/tclsh
+
+# Print a message to the console
+puts "Please enter your name:"
+
+# Get a line of input from the user and store it in the 'NAME' variable
+gets stdin NAME
+
+# Print a personalized greeting
+puts "Hello, $NAME! WELCOME TO TCL SCRIPTING"
